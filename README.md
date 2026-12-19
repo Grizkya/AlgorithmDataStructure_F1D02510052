@@ -7,79 +7,79 @@ Repository ini berisi kumpulan kode program menggunakan bahasa Java yang mencaku
 
 Implementasi konsep pewarisan (inheritance) menggunakan class sepeda.
 
-Sepeda.java - Class induk sepeda.
+`Sepeda.java` - Class induk sepeda.
 
-SpdManual.java - Class turunan untuk sepeda manual.
+`SpdManual.java` - Class turunan untuk sepeda manual.
 
-SpdAnak.java - Class turunan untuk sepeda anak.
+`SpdAnak.java` - Class turunan untuk sepeda anak.
 
 ### 2. Linked List
 
-Implementasi beberapa jenis struktur data Linked List dengan data bertipe `int`.
+Implementasi beberapa jenis struktur data Linked List dengan data bertipe int.
 
-AbstractLinkedList.java - Kelas abstrak yang menjadi kerangka semua jenis linked list.
+`Node.java` - Class node untuk menyimpan data dan penunjuk ke node berikutnya.
 
-SingleLinkedList.java - Single Linked List, setiap node hanya punya penunjuk `next`.
+`AbstractLinkedList.java` - Kelas abstrak yang menjadi kerangka semua jenis linked list.
 
-DoubleLinkedList.java - Double Linked List, setiap node punya penunjuk `next` dan `prev`.
+`SingleLinkedList.java` - Single Linked List, setiap node hanya punya penunjuk next.
 
-CircularLinkedList.java - Circular Linked List, node terakhir terhubung kembali ke node pertama.
+`DoubleNode.java` - Class node untuk Double Linked List, menambah penunjuk prev.
 
-Node.java - Class node untuk menyimpan data dan penunjuk ke node berikutnya.
+`DoubleLinkedList.java` - Double Linked List, setiap node punya penunjuk next dan prev.
 
-DoubleNode.java - Class node untuk Double Linked List, menambah penunjuk `prev`.
+`CircularLinkedList.java` - Circular Linked List, node terakhir terhubung kembali ke node pertama.
 
 ### 3. Stack
 
 Implementasi struktur data Stack dengan prinsip LIFO (Last In, First Out).
 
-Stack.java - Stack berbasis node, dengan operasi `push`, `pop`, dan `peek`.
+`Stack.java` - Stack berbasis node, dengan operasi push, pop, dan peek.
 
 ### 4. Queue
 
 Implementasi struktur data Queue dengan prinsip FIFO (First In, First Out).
 
-Queue.java - Queue berbasis circular linked list, dengan operasi `enqueue`, `dequeue`, dan `peek`.
+`Queue.java` - Queue berbasis circular linked list, dengan operasi enqueue, dequeue, dan peek.
 
 ### 5. Infix to Postfix
 
 Konversi ekspresi matematika dari bentuk infix ke postfix dengan memanfaatkan struktur data Stack.
 
-InfixToPostfix.java - Mengubah infix menjadi postfix, dengan Stack menampung operator dan tanda kurung.
+`InfixToPostfix.java` - Mengubah infix menjadi postfix, dengan Stack menampung operator dan tanda kurung.
 
 ### 6. Sorting
 
 Implementasi berbagai algoritma pengurutan data pada Single Linked List.
 
-BubbleSort.java - Bubble Sort.
+`Sorter.java` - Class abstrak pendukung sorting, mencatat jumlah perbandingan, pertukaran, dan waktu eksekusi.
 
-InsertionSort.java - Insertion Sort.
+`BubbleSort.java` - Bubble Sort.
 
-MergeSort.java - Merge Sort.
+`InsertionSort.java` - Insertion Sort.
 
-QuickSort.java - Quick Sort.
+`MergeSort.java` - Merge Sort.
 
-SelectionSort.java - Selection Sort.
+`QuickSort.java` - Quick Sort.
 
-ShellSort.java - Shell Sort.
+`SelectionSort.java` - Selection Sort.
 
-Sorter.java - Class abstrak pendukung sorting, mencatat jumlah perbandingan, pertukaran, dan waktu eksekusi.
+`ShellSort.java` - Shell Sort.
 
-SortingMain.java - Class utama untuk menjalankan semua algoritma sorting.
+`SortingMain.java` - Class utama untuk menjalankan semua algoritma sorting.
 
 ### 7. Tree
 
 Implementasi struktur data Tree yang memiliki hubungan antar-node secara hierarkis.
 
-BinaryTree.java - Implementasi Binary Tree dengan traversal inorder, preorder, postorder, dan level order.
+`BinaryTree.java` - Implementasi Binary Tree dengan traversal inorder, preorder, postorder, dan level order.
 
-TreeNode.java - Class node pada Tree, menyimpan data serta anak kiri dan kanan.
+`TreeNode.java` - Class node pada Tree, menyimpan data serta anak kiri dan kanan.
 
 ### 8. Binary Search Tree
 
 Implementasi struktur data Binary Search Tree (BST), yaitu tree yang memiliki aturan pengurutan nilai pada setiap node.
 
-BinarySearchTree.java - BST dengan operasi `insert`, `search`, `delete`, `min`, dan `max`. Nilai lebih kecil di kiri, lebih besar di kanan.
+`BinarySearchTree.java` - BST dengan operasi insert, search, delete, min, dan max. Nilai lebih kecil di kiri, lebih besar di kanan.
 
 ## Cara Menjalankan
 
