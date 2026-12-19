@@ -94,7 +94,7 @@ Implementasi struktur data Binary Search Tree (BST), yaitu tree yang memiliki at
 
 4. Jalankan program:
 ```bash
-   java Main
+   java NamaClass
 ```
 
 ## Identitas
