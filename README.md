@@ -102,3 +102,4 @@ BinarySearchTree.java - BST dengan operasi `insert`, `search`, `delete`, `min`, 
 |---|---|
 | **Nama** | Ghaitsa Rizky Amalia |
 | **NIM** | F1D02510052 |
+| **Kelas** | B |
